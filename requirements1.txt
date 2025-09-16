@@ -1,0 +1,15 @@
+##para executar pip install -r requirements.txt
+transformers
+torch
+sentence-transformers
+faiss-cpu
+langchain
+langchain-core
+langchain-community
+huggingface-hub
+langchain-huggingface
+pydantic
+google-generativeai
+tiktoken
+python-dotenv
+langchain-openai
